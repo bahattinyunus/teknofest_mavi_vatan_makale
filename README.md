@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-mavi-vatan`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -110,7 +114,7 @@ Tüm araştırma çıktıları, aşağıdaki askeri disiplin ve akademik standar
 ## 📂 DİZİN YAPISI (DIRECTORY STRUCTURE)
 
 ```
-teknofest_mavi_vatan_makale/
+teknofest-mavi-vatan/
 ├── 📄 README.md              # Komuta Merkezi (Şu an buradasınız)
 ├── 📚 references/            # İstihbarat Kaynakları ve Literatür
 ├── 📝 drafts/                # Taslak Çalışmalar (WIP)
